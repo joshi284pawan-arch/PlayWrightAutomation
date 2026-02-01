@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Playwright & Test Results
+.playwright/
+test-results/
+blob-report/
+playwright-report/
+
+# Screenshots (Generated during test failures)
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# Reports (Generated)
+cucumber-report.html
+cucumber-report.json
+allure-report/
+allure-results/
+
+# OS Files
+.DS_Store
+Thumbs.db
+.directory
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Temp & Build
+dist/
+build/
+temp/
+tmp/
+
+# System Files
+.git/
